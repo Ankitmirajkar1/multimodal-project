@@ -1,0 +1,13 @@
+streamlit
+groq
+python-dotenv
+langchain-core
+langsmith
+numpy
+Pillow
+opencv-python
+gtts
+PyPDF2
+pdf2image
+pytesseract
+openai
